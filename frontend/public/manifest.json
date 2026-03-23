@@ -1,0 +1,16 @@
+{
+  "name": "RAMONA Boutique",
+  "short_name": "RAMONA",
+  "description": "Tu boutique bohemia. Ropa, calzado, accesorios y hogar con un estilo unico y calido.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#5C4033",
+  "icons": [
+    {
+      "src": "ramona_logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ]
+}
